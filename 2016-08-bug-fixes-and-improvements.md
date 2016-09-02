@@ -19,7 +19,7 @@
   - isDevelopMode()  // refer DevelopData section
 
 ### PrecomputeData
-+ Add feature of avoidance the violation reference
++ Add feature of avoidance the violating reference
 
 ### Standard Communication
 + Common
