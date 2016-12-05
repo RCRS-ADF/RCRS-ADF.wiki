@@ -6,6 +6,11 @@
 + Fix Bug
   - getPosition()
 
+### Clustering
++ Add cluster dump method
+  - getClusterEntitiesTable()
+  - getClusterEntityIDsTable()
+
 ### Action
 + Add ActionRefill class
   - Alias of ActionRest (for perspicuity)
